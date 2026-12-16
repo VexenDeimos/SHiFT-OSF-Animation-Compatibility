@@ -38,4 +38,4 @@ The v0.1.0 functional implementation passed local in-game regression testing as 
 
 ## Credits and licensing
 
-Credit to the authors of SHiFT and OSF Animation for their original mods. No upstream source files or DLLs are bundled. Review the upstream licenses and choose the distribution license for this independent shim before publishing.
+Credit to the authors of SHiFT and OSF Animation for their original mods. No upstream source files or DLLs are bundled.
