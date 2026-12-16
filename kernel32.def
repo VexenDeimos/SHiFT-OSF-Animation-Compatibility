@@ -1,0 +1,17 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+GetModuleHandleW
+GetModuleFileNameW
+GetCurrentProcess
+ReadProcessMemory
+VirtualAlloc
+VirtualFree
+VirtualProtect
+FlushInstructionCache
+CreateFileW
+ReadFile
+WriteFile
+FlushFileBuffers
+CloseHandle
+CreateDirectoryW
+OutputDebugStringA
